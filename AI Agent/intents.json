@@ -1,0 +1,36 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "action": "say_hello"
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "what's the weather in {city}",
+        "tell me the weather in {city}",
+        "how's the weather in {city}",
+        "weather forecast in {city}",
+        "can you tell me the weather in {city}"
+      ],
+      "action": "get_weather"
+    },
+    {
+      "tag": "sum",
+      "patterns": [
+        "add {number1} and {number2}",
+        "sum of {number1} and {number2}",
+        "addition of {number1} and {number2}",
+        "please add up {number1} and {number2}"
+      ],
+      "action": "calculate_sum"
+    }
+  ]
+}
